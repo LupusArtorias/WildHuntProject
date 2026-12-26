@@ -14,22 +14,17 @@
     <div class="container">
       <h1>Attributions</h1>
       <p>Giving credit where it’s due. (A surprisingly civilised tradition.)</p>
-      <button id="theme-toggle" class="btn toggle-btn" type="button">Switch to Dark Mode</button>
+      <button id="theme-toggle" class="toggle-btn" type="button" hidden>Switch to Dark Mode</button>
     </div>
   </header>
 
   <nav class="site-nav" aria-label="Primary">
     <div class="container">
-      <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false">Menu</button>
-      <ul id="nav-links" class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="challenges/index.html">Challenges</a></li>
-        <li><a href="past/index.html">Past challenges</a></li>
-      </ul>
+      <a class="home-link" href="index.html">Home</a>
     </div>
   </nav>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section id="attributions">
       <div class="container">
         <h2>Icon sources</h2>
