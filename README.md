@@ -1,102 +1,32 @@
-# 🐺 Wild Hunt Project
+# Wild Hunt Project
 
-## 🌍 Overview
+Wild Hunt is a voluntary, decentralised project. The [Manifest](index.html#creed) is a guide for people who choose to work on problems they care about, alone or with others.
 
-The **Wild Hunt Project** is a **manifesto-driven initiative** focused on building **decentralised, open organisations** where people choose to work together to confront meaningful problems with care, intelligence, and responsibility.
+## The Manifest
 
-It is not a company, platform, or movement in the traditional sense. It is a shared framework for **problem-hunting** — a way of thinking and acting that values collaboration over hierarchy, wisdom over noise, and long-term impact over short-term attention.
+- **Purpose with Responsibility** — Reduce harm and consider who bears the costs of your choices.
+- **Solutions Without Fear** — Respect people’s dignity and freedom to choose. Work without coercion or intimidation.
+- **Legality, Ethics, and Morality** — Act within the law, listen to those who bear the risk, and weigh the consequences of acting and waiting.
+- **Balanced Action** — Respond in proportion to what you know and what’s at stake. Change course or stop when the evidence calls for it.
+- **Humility Over Pride** — Put the work ahead of recognition. Hear criticism, acknowledge mistakes, and change your mind when warranted.
+- **Preservation of Freedom** — Protect your independence and respect others’ freedom to disagree, step back, or leave.
+- **Accountability and Fair Process** — Hear the people involved, weigh the evidence fairly, respond proportionately, and protect privacy. Each team owns its decisions.
+- **Learn from History** — Look at what worked, what failed, and why. Apply those lessons with care.
 
-A **Wild Hunt Problem-Hunter** is anyone who commits to purposeful action, guided by ethical judgement, respect for others, and a willingness to engage with complex challenges without domination or spectacle.
+## Core Foundations
 
-This repository contains the **official website** for the Wild Hunt Project, including its manifesto, core foundations, and invitation to walk the path.
+- **Astutia — Collaboration & Community.** Define problems with the people affected where possible. Work across disciplines and share what you learn responsibly.
+- **Ferocies — Protect & Act.** Act with care when waiting puts people at risk. Protect people now and address the causes of harm.
+- **Sapientes — Wisdom & Innovation.** Think carefully, test ideas, and revise them as you learn. Seek solutions that hold up over time.
 
----
+## Walk the Path
 
-## 🎯 Purpose
+Participation is voluntary and self-directed. You can take part without applying or sharing your identity. Bring a problem you care about and take one concrete step. Listening to the people affected can be that step. Share what you tried, learned, and decided if you choose.
 
-The Wild Hunt Project exists to:
+Learning enough to decide that stopping is the responsible choice counts as follow-through. So does learning from an attempt that failed.
 
-- Support **decentralised collaboration** around real-world problems  
-- Encourage **ethical, legal, and responsible action**  
-- Promote **thoughtful innovation** grounded in learning and experimentation  
-- Enable individuals and small teams to act without gatekeeping or permission  
+## Website
 
-The project does not promise easy answers. It provides a **moral and practical framework** for people who are willing to stay with difficult problems and address them with care.
+Open [index.html](index.html) to view the site. The homepage uses [home.css](home.css) and runs without JavaScript or a build step. [Icon attributions](attributions.html) are listed separately.
 
----
-
-## 🗂️ Repository Structure
-
-This repository contains a static website built with simplicity and longevity in mind.
-
-- `index.html` – Main site: Overview, Manifesto, Core Foundations, Walk the Path  
-- `attributions.html` – Credits and icon attributions  
-- `styles.css` – Responsive layout with light and dark mode  
-- `script.js` – Behavioural logic (theme toggle, accessibility helpers)  
-- `images/` – Logos and visual assets  
-- `README.md` – Project overview and orientation
-
----
-
-## 📜 The Manifesto
-
-The Wild Hunt manifesto defines the ethical boundaries and working philosophy of problem-hunting.
-
-Key principles include:
-
-- **Purpose with Responsibility**  
-  Reduce harm while carefully considering consequences.
-
-- **Solutions Without Fear or Domination**  
-  Uphold freedom, dignity, and agency in all actions.
-
-- **Lawful and Ethical Action**  
-  Operate within legal and moral boundaries with accountability.
-
-- **Balanced Response**  
-  Address urgent needs without creating long-term harm.
-
-- **Humility Over Ego**  
-  Focus on outcomes, not recognition.
-
-- **Sustainable Independence**  
-  Protect personal well-being and autonomy.
-
-- **Clear Governance**  
-  Illegal, unethical, or immoral conduct is incompatible with participation.
-
-- **Learning from History**  
-  Apply past lessons thoughtfully to present challenges.
-
----
-
-## 🧱 Core Foundations
-
-The Wild Hunt Project rests on three interconnected foundations:
-
-### Astutia — Collaboration and Community
-
-Astutia values shared understanding and collective effort. Problem-Hunters work openly across disciplines and backgrounds, building trust-based communities capable of addressing systemic and global challenges.
-
-### Ferocies — Protect and Act
-
-Ferocies is the resolve to act when inaction would cause harm. It balances urgency with restraint, focusing on protecting people now while addressing root causes to reduce future risk.
-
-### Sapientes — Wisdom and Innovation
-
-Sapientes represents disciplined thinking and responsible innovation. Problem-Hunters combine knowledge, experimentation, and reflection to create sustainable solutions and continuously improve their methods.
-
----
-
-## 🛤️ Walk the Path
-
-Participation in the Wild Hunt Project is **voluntary and open**.  
-There are no applications, memberships, or approvals.
-
-If the purpose and principles resonate with you, you are already on the path.
-
-You may associate publicly with the project or remain private under a chosen name. Some problem-hunters work alone, others form teams. What matters is not visibility, but intent and conduct.
-
-The project asks for responsibility, not allegiance.
-
-_No banners. No masters. Just the road, the work, and the will to see it through._ ❤️
+Before publishing, run `python3 scripts/check-release.py HEAD` from the repository root to check the files in the release commit.
